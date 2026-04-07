@@ -6,7 +6,7 @@ require_once 'ItemPedido.php';
 require_once 'Pedido.php';
 
 // Dependência (uso de classes dentro de outra)
-$cliente = new Cliente("João Silva", "joao@email.com");
+$cliente = new Cliente("Dilermando Lourenço", "dilermandolourencocanal@.com");
 
 $produto1 = new Produto("Notebook", 3000);
 $produto2 = new Produto("Mouse", 100);
